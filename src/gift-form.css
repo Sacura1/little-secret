@@ -1,0 +1,17 @@
+/* Keep the form, input focus and entered values mounted while switching gift types. */
+.gift-extra {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition: grid-template-rows .28s var(--ease), visibility 0s .28s;
+}
+.gift-extra > div { min-height: 0; overflow: hidden; }
+.gift-extra.is-visible {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition: grid-template-rows .28s var(--ease), visibility 0s;
+}
+.gift-types { scroll-margin-top: 24px; }
+@media (prefers-reduced-motion: reduce) {
+  .gift-extra, .gift-extra.is-visible { transition: none; }
+}

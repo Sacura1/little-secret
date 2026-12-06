@@ -1,0 +1,11 @@
+/* Give the character's expression room above the ribbon in compact question scenes. */
+@media (max-width: 760px) {
+  main:is([data-stage=answer], [data-stage=wrong], [data-stage=correct]):has(.bunny.has-3d) .theatre {
+    height: 260px;
+  }
+  main:is([data-stage=answer], [data-stage=wrong], [data-stage=correct]) .bunny.has-3d {
+    bottom: 65px;
+  }
+}
+footer:has(.bunny-version) { flex-wrap: wrap; gap: 12px 20px; }
+footer .bunny-version { position: static; transform: none; color: inherit; font-size: 10px; padding: 4px 0; }

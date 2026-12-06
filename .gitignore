@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.netlify/
+.data/
+.env*
+*.log
+
+# Local media editing workspace and generated media
+demo-edit/
+__pycache__/
+
+# Original Meshy exports and generation responses (optimized web assets are in public/)
+art/meshy/*
+!art/meshy/bunny-reference.png
