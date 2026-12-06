@@ -1,14 +1,12 @@
 # Little Secret
 
-A Christmas gift experience with a plush bunny, one personal question, and a tactile animated reveal. Built with Vite, vanilla JavaScript, Web Audio, Netlify Server, and private Netlify Blobs gift documents.
+A holiday gift experience with a curious little bunny, one personal question, and a tactile animated reveal. Built with Vite, vanilla JavaScript, Web Audio, Netlify Server, and private Netlify Blobs gift documents.
 
 [Open Little Secret](https://little-secret-gifts.netlify.app)
 
 ![Little Secret](docs/screenshots/01-home.png)
 
-## Netlify Unwrapped
-
-Theme: **Gifting**. Featured primitive: **Netlify Server**.
+## How it works
 
 Netlify Server handles gift creation, checks the recipient's answer, and releases the gift contents only after a correct answer. Netlify Blobs persists the gift documents so shared links keep working across visits and server restarts. The entry point is `netlify/server/index.mjs`; the API implementation is `server/api.mjs`.
 
